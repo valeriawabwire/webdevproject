@@ -1,0 +1,101 @@
+/* General Styles */
+body {
+    font-family: 'Georgia', serif;
+    background-color: #f9e4e8; /* light pink nude */
+    margin: 0;
+    padding: 0;
+    color: #000; /* black text */
+}
+
+/* HEADER */
+header {
+    background-color: #f9e4e8;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5em;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+header p {
+    font-size: 1.2em;
+    font-style: italic;
+    margin-top: 10px;
+    opacity: 0.85;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #f1d4d9;
+    padding: 12px 0;
+}
+
+nav a {
+    color: black;
+    font-style: italic;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* MENU SECTION */
+.menu-section {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    text-align: center;
+}
+
+.menu-item {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 350px; /* fixed vertical look */
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.menu-item h3 {
+    font-size: 1.6em;
+    font-weight: bold;
+    font-style: italic;
+    margin-top: 15px;
+}
+
+.menu-item p {
+    margin: 8px 0;
+    font-size: 1em;
+    line-height: 1.5;
+}
+
+/* FOOTER */
+footer {
+    background-color: #f1d4d9;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 14px;
+}
